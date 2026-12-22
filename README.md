@@ -62,7 +62,7 @@ Since the repo is on GitHub, you can create and edit posts without running anyth
 _config.yml                         Site configuration
 _layouts/
   default.html                      Base template (header + main + footer)
-  landing.html                      Homepage (accordion + modal popups)
+  landing.html                      Homepage (portrait + Leader/Scholar/Educator/Creator links)
   home.html                         Blog index grid with pagination
   post.html                         Individual blog post
   page.html                         Generic static page
@@ -93,7 +93,7 @@ search-data.json                    Auto-generated search index
 
 | File | URL | Layout | Notes |
 |------|-----|--------|-------|
-| `index.html` | `/` | landing | Homepage with accordion/modal |
+| `index.html` | `/` | landing | Homepage: portrait with four links (Leader, Scholar, Educator, Creator) |
 | `about.html` | `/about.html` | page | Bio, CV link, publications, contact |
 | `blog.html` | `/blog.html` | home | Blog grid, page 1 |
 | `blog-page-N.html` | `/blog-page-N.html` | home | Blog pages 2–14 |
@@ -101,7 +101,7 @@ search-data.json                    Auto-generated search index
 | `leader.html` | `/leader.html` | page | Leadership roles and accomplishments |
 | `calendar.html` | `/calendar.html` | page | Events calendar |
 | `post-index.html` | `/post-index.html` | default | Full post list sorted by date |
-| `courses.html` | `/courses.html` | page | Course listing |
+| `courses.html` | `/courses/` | page | Course listing |
 | `404.html` | `/404.html` | default | Custom error page |
 
 ---
@@ -192,7 +192,7 @@ The tagline links in the header (Leader / Scholar / Educator / Creator) also liv
 
 ## Courses
 
-Course subsites live in the `courses/` directory and are served at `/courses/<name>/`. Each course has its own folder with its own HTML files. A top-level `courses.html` and the `courses/` index list all courses.
+Course subsites live in the `courses/` directory and are served at `/courses/<name>/`. Each course has its own folder with its own HTML files. The course list at `/courses/` is built from the top-level `courses.html`; edit that file. Do not add a `courses/index.html`: it would override it.
 
 ---
 
