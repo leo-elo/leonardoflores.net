@@ -489,15 +489,10 @@ table th {
 .post-thumbnail-image {
     width: 100%;
     height: var(--thumbnail-height);
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
     margin: 0;
     display: block;
-    transition: transform 0.3s ease;
-}
-
-.post-card:hover .post-thumbnail-image {
-    transform: scale(1.05);
 }
 
 /* Placeholder for posts without images */

@@ -10,9 +10,9 @@ layout: default
 }
 .cw-hero img {
     width: 100%;
-    height: 450px;
-    object-fit: cover;
-    object-position: center top;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
     display: block;
 }
 .cw-page {
@@ -93,7 +93,6 @@ layout: default
     color: #FDE801 !important;
 }
 @media (max-width: 768px) {
-    .cw-hero img { height: 280px; }
     .cw-title { font-size: 1.75rem; }
 }
 </style>
